@@ -5,17 +5,17 @@ from flask import Flask, render_template, request, redirect
 app = Flask(__name__)
 
 # In-memory todo list (resets on server restart)
-todos = []
+todos: list[str] = []
 
 
 @app.route("/")
-def home():
+def home() -> str:
     """Render the todo list page."""
     return render_template("index.html", todos=todos)
 
 
 @app.route("/add", methods=["POST"])
-def add():
+def add() -> str:
     """Add a new task from form data."""
     task = request.form.get("task")
     if task:
@@ -24,7 +24,7 @@ def add():
 
 
 @app.route("/delete/<int:index>")
-def delete(index):
+def delete(index: int) -> str:
     """Delete a task by index if valid."""
     if 0 <= index < len(todos):
         todos.pop(index)
