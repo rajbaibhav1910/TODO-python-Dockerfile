@@ -1,4 +1,8 @@
-﻿"""Simple Flask todo application with in-memory storage."""
+﻿"""Simple Flask todo application with in-memory storage.
+
+Run with: python app.py
+Access at: http://localhost:5000
+"""
 
 from flask import Flask, render_template, request, redirect
 
