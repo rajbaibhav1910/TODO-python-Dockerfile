@@ -6,6 +6,7 @@ Access at: http://localhost:5000
 
 from flask import Flask, render_template, request, redirect
 
+# Flask application instance
 app = Flask(__name__)
 
 # In-memory todo list (resets on server restart); list[str] requires Python 3.9+
