@@ -8,7 +8,7 @@ from flask import Flask, render_template, request, redirect
 
 app = Flask(__name__)
 
-# In-memory todo list (resets on server restart)
+# In-memory todo list (resets on server restart); list[str] requires Python 3.9+
 todos: list[str] = []
 
 
